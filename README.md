@@ -1,3 +1,4 @@
-# Lapet: Kite Duel privacy policy
+# Lapet: Kite Duel
 
-The page is at https://mayurraval.github.io/lapet-privacy/
+- Privacy policy: https://mayurraval.github.io/lapet-privacy/
+- Terms of service: https://mayurraval.github.io/lapet-privacy/terms.html
